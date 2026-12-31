@@ -385,6 +385,12 @@ impl Coin {
             _ => None,
         }
     }
+    /// Whether hardware built for `params` can mine this coin. Matching (n,k) is not enough when a
+    /// 200,9 coin changes the hash function, which `z15_compatible: false` records.
+    pub fn runs_on(&self, params: &str) -> bool {
+        self.params() == params
+            && !(self.nk() == Some((200, 9)) && self.z15_compatible == Some(false))
+    }
     /// Editorial group order: the three parameter sets miners most often browse here first,
     /// followed by the remaining exact sets by n,k, with unknown parameters last.
     pub fn param_key(&self) -> (u8, u32, u32) {
@@ -2552,6 +2558,20 @@ impl Data {
 mod tests {
     use super::*;
     use std::path::PathBuf;
+
+    #[test]
+    fn a_200_9_coin_with_another_hash_function_does_not_run_on_zcash_asics() {
+        let coin = |n, k, z15| Coin {
+            equihash: Some(Equihash { n: Some(n), k: Some(k) }),
+            z15_compatible: z15,
+            ..Default::default()
+        };
+        assert!(coin(200, 9, Some(true)).runs_on("200,9"));
+        assert!(coin(200, 9, None).runs_on("200,9"));
+        assert!(!coin(200, 9, Some(false)).runs_on("200,9"));
+        assert!(!coin(144, 5, Some(false)).runs_on("200,9"));
+        assert!(coin(144, 5, Some(false)).runs_on("144,5"));
+    }
 
     #[test]
     fn grand_pool_uses_operator_confirmed_display_name() {
