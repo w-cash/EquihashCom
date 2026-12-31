@@ -18,7 +18,7 @@ struct Economics<'a> {
 }
 
 fn economics<'a>(coin: &'a Coin, miner: &Miner) -> Option<Economics<'a>> {
-    if !coin.active() || coin.params() != miner.equihash {
+    if !coin.active() || !coin.runs_on(&miner.equihash) {
         return None;
     }
     let hashrate = miner.hashrate_ksol?;
@@ -278,7 +278,7 @@ pub fn detail(d: &Data, miner: &Miner) -> Markup {
     let coins: Vec<_> = d
         .coins
         .iter()
-        .filter(|coin| coin.active() && coin.params() == miner.equihash)
+        .filter(|coin| coin.active() && coin.runs_on(&miner.equihash))
         .collect();
     let max_network = coins
         .iter()

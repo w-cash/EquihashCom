@@ -319,6 +319,15 @@
       "bytes": 2378,
       "bg": "tile",
       "source_px": "128x128"
+    },
+    "tcash": {
+      "file": null,
+      "source_url": null,
+      "fetched_at": "2026-12-31T23:40:00.000Z",
+      "kind": "fallback",
+      "license_note": "Generated monogram: added by hand, logo not fetched yet.",
+      "monogram": "T",
+      "tried": []
     }
   },
   "pools": {
@@ -1945,6 +1954,36 @@
       "bytes": 250,
       "source_px": "64x64 viewBox",
       "domain": "molepool.com"
+    },
+    "tcash:pool.tcash.one": {
+      "file": null,
+      "source_url": null,
+      "fetched_at": "2026-12-31T23:40:00.000Z",
+      "kind": "fallback",
+      "license_note": "Generated monogram: added by hand, logo not fetched yet.",
+      "monogram": "T",
+      "tried": [],
+      "domain": "tcash.one"
+    },
+    "tcash:suprnova.cc": {
+      "file": null,
+      "source_url": null,
+      "fetched_at": "2026-12-31T23:40:00.000Z",
+      "kind": "fallback",
+      "license_note": "Generated monogram: added by hand, logo not fetched yet.",
+      "monogram": "S",
+      "tried": [],
+      "domain": "suprnova.cc"
+    },
+    "tcash:ariabrain.com": {
+      "file": null,
+      "source_url": null,
+      "fetched_at": "2026-12-31T23:40:00.000Z",
+      "kind": "fallback",
+      "license_note": "Generated monogram: added by hand, logo not fetched yet.",
+      "monogram": "AP",
+      "tried": [],
+      "domain": "ariabrain.com"
     }
   },
   "vendors": {

@@ -161,7 +161,7 @@ pub fn index(d: &Data) -> Markup {
     let z15 = d
         .coins
         .iter()
-        .filter(|c| c.active() && c.nk() == Some((200, 9)))
+        .filter(|c| c.active() && c.runs_on("200,9"))
         .count();
     let merged_pools = d
         .live_pools()
@@ -619,7 +619,7 @@ fn coin_pools<'a>(d: &'a Data, c: &Coin) -> Vec<&'a Pool> {
 fn compatible_miners<'a>(d: &'a Data, c: &Coin) -> Vec<&'a Miner> {
     d.miners
         .iter()
-        .filter(|m| m.equihash == c.params())
+        .filter(|m| c.runs_on(&m.equihash))
         .collect()
 }
 
@@ -685,7 +685,7 @@ pub fn coin(d: &Data, c: &Coin) -> Markup {
                             div class="section-head" { div { h2 id="qa-title" { "Common questions" } p { "Answers for this coin." } } a href="/contribute#question" { "Ask or improve an answer" } }
                             details open {
                                 summary { "Can an Antminer Z15 Pro mine " (c.name) "?" }
-                                p { @if c.nk() == Some((200, 9)) { "Yes. The Z15 Pro runs Equihash 200,9, which exactly matches this network. Use the hardware page to compare output and power assumptions." } @else { "No. The Z15 Pro runs Equihash 200,9, while this network uses " (c.params()) ". Matching the Equihash name alone is not enough; n and k must match." } }
+                                p { @if c.runs_on("200,9") { "Yes. The Z15 Pro runs Equihash 200,9, which exactly matches this network. Use the hardware page to compare output and power assumptions." } @else if c.nk() == Some((200, 9)) { "No. This network uses the 200,9 parameters with a different hash function, so Equihash ASICs built for Zcash do not work on it unmodified." } @else { "No. The Z15 Pro runs Equihash 200,9, while this network uses " (c.params()) ". Matching the Equihash name alone is not enough; n and k must match." } }
                             }
                             details {
                                 summary { "How should I choose a pool?" }
@@ -701,7 +701,7 @@ pub fn coin(d: &Data, c: &Coin) -> Markup {
                     aside class="entity-side" {
                         @if is_zcash { (crate::views::research::coin_note(d)) }
                         section class="side-card" { h2 { "Compatible hardware" }
-                            @if miners.is_empty() { p class="na" { "None of the manufacturer specifications we have checked match this parameter set." } }
+                            @if miners.is_empty() { p class="na" { "None of the manufacturer specifications we have checked match this network." } }
                             @for m in miners.iter().take(5) { a class="side-row" href={"/asics/" (m.id)} { span { (m.maker) " " strong { (m.model) } } small { (fmt::opt_num(m.hashrate_ksol)) " kSol/s · " (fmt::int(m.watts)) " W" } } }
                             a class="more-link" href="/asics" { "All ASICs →" }
                         }

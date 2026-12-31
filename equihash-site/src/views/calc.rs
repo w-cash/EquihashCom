@@ -766,7 +766,7 @@ pub fn render(d: &Data, q: &CalcQuery) -> Markup {
                         span id="calc-share-status" role="status" aria-live="polite" {}
                     }
                     p class="small" { "Expected pool-credit basis = (your hashrate ÷ compatible network hashrate) × (86,400 ÷ target block time) × miner reward × (1 − selected pool fee). This steady-state model does not prove what a pool credited. Merged-mined auxiliary coins are excluded and electricity is counted once." }
-                    p class="small" id="o-note" hidden[z15] { (coin.label) " uses Equihash " (coin.params()) ". The Antminer presets are 200,9 machines and won't mine it." }
+                    p class="small" id="o-note" hidden[z15] { (coin.label) " uses Equihash " (coin.params()) @if coin.nk() == Some((200, 9)) { " with a different hash function" } ". The Antminer presets are built for Zcash's Equihash 200,9 and won't mine it." }
                     section class="calc-reconciliation" id="calc-reconciliation" aria-labelledby="reconciliation-title" {
                         h2 id="reconciliation-title" { "Compare with a pool result" }
                         p { "These optional amounts stay in this browser. Do not enter a wallet seed, private key, password or pool credential." }
