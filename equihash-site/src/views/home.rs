@@ -926,12 +926,12 @@ fn z15_box(d: &Data) -> Markup {
     let coins: Vec<&Coin> = d
         .coins
         .iter()
-        .filter(|c| c.active() && c.nk() == Some((200, 9)) && c.pool_count > 0)
+        .filter(|c| c.active() && c.runs_on("200,9") && c.pool_count > 0)
         .collect();
     let mut other_params: Vec<String> = d
         .coins
         .iter()
-        .filter(|c| c.active() && c.z15_compatible != Some(true))
+        .filter(|c| c.active() && c.z15_compatible != Some(true) && c.nk() != Some((200, 9)))
         .map(|c| c.params())
         .filter(|p| p != "n/a")
         .collect();
