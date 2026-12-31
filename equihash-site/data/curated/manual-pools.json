@@ -472,6 +472,176 @@
       "blocks_observed_at": "2026-10-02T23:40:00.000Z",
       "min_payout_source": "https://unmineable.com/support/article/how-to-setup-antminer-for-asic-mining",
       "min_payout_observed_at": "2026-10-02T23:40:00.000Z"
+    },
+    {
+      "id": "tcash:pool.tcash.one",
+      "name": "TCASH Mainnet pool",
+      "coin": "TCSH",
+      "coin_id": "tcash",
+      "url": "https://pool.tcash.one/",
+      "hashrate": 343340,
+      "hashrate_unit": "Sol/s",
+      "hashrate_is_reported": false,
+      "miners": 59,
+      "workers": 152,
+      "fee_pct": 0,
+      "schemes": [
+        {
+          "scheme": "PROP",
+          "fee_pct": 0
+        }
+      ],
+      "payout_schemes": [
+        "PROP"
+      ],
+      "min_payout": 0.05,
+      "min_payout_unit": "TCSH",
+      "blocks_last_1000": null,
+      "last_block_height": null,
+      "last_block_time": null,
+      "region": null,
+      "regions": [],
+      "country_code": null,
+      "merged_mining": {
+        "supported": false,
+        "coins": [],
+        "note": null
+      },
+      "solo": false,
+      "active": true,
+      "source_name": "TCASH pool page and public stats API",
+      "source_url": "https://pool.tcash.one/",
+      "from_miningpoolstats": false,
+      "verified_at": "2026-12-31T23:31:19Z",
+      "notes": "Operated by the TCASH project. GPU: stratum+tcp://pool.tcash.one:3334; CPU: port 3333. Fee and minimum payout come from the pool page, the PROP scheme from the project's published pool documentation.",
+      "basis": "pool_api",
+      "hashrate_source": "https://pool.tcash.one/api/stats",
+      "hashrate_observed_at": "2026-12-31T23:31:19Z",
+      "fee_source": "https://pool.tcash.one/",
+      "fee_observed_at": "2026-12-31T23:31:19Z",
+      "miners_source": "https://pool.tcash.one/api/stats",
+      "miners_observed_at": "2026-12-31T23:31:19Z",
+      "blocks_source": "https://pool.tcash.one/api/stats",
+      "blocks_observed_at": "2026-12-31T23:31:19Z",
+      "min_payout_source": "https://pool.tcash.one/",
+      "min_payout_observed_at": "2026-12-31T23:31:19Z",
+      "hashrate_window_s": 300
+    },
+    {
+      "id": "tcash:suprnova.cc",
+      "name": "Suprnova",
+      "coin": "TCSH",
+      "coin_id": "tcash",
+      "url": "https://tcash.suprnova.cc/",
+      "hashrate": null,
+      "hashrate_unit": "Sol/s",
+      "hashrate_is_reported": false,
+      "miners": null,
+      "workers": null,
+      "fee_pct": 1,
+      "schemes": [
+        {
+          "scheme": "PPLNS",
+          "fee_pct": 1
+        },
+        {
+          "scheme": "SOLO",
+          "fee_pct": 1
+        }
+      ],
+      "payout_schemes": [
+        "PPLNS",
+        "SOLO"
+      ],
+      "min_payout": 0.05,
+      "min_payout_unit": "TCSH",
+      "blocks_last_1000": null,
+      "last_block_height": null,
+      "last_block_time": null,
+      "region": null,
+      "regions": [],
+      "country_code": null,
+      "merged_mining": {
+        "supported": false,
+        "coins": [],
+        "note": null
+      },
+      "solo": true,
+      "active": true,
+      "source_name": "Suprnova TCASH pool page",
+      "source_url": "https://tcash.suprnova.cc/",
+      "from_miningpoolstats": false,
+      "verified_at": "2026-12-31T07:17:00Z",
+      "notes": "GPU: stratum+tcp://tcash.suprnova.cc:8584; CPU: port 8583; solo: port 8585. Hashrate and miner count were not readable when checked, so they are left as n/a.",
+      "basis": null,
+      "hashrate_source": "https://tcash.suprnova.cc/",
+      "hashrate_observed_at": "2026-12-31T07:17:00Z",
+      "fee_source": "https://tcash.suprnova.cc/",
+      "fee_observed_at": "2026-12-31T07:17:00Z",
+      "miners_source": "https://tcash.suprnova.cc/",
+      "miners_observed_at": "2026-12-31T07:17:00Z",
+      "blocks_source": "https://tcash.suprnova.cc/",
+      "blocks_observed_at": "2026-12-31T07:17:00Z",
+      "min_payout_source": "https://tcash.suprnova.cc/",
+      "min_payout_observed_at": "2026-12-31T07:17:00Z"
+    },
+    {
+      "id": "tcash:ariabrain.com",
+      "name": "AriaPool",
+      "coin": "TCSH",
+      "coin_id": "tcash",
+      "url": "https://pool.ariabrain.com/tcsh.html",
+      "hashrate": 0,
+      "hashrate_unit": "Sol/s",
+      "hashrate_is_reported": false,
+      "miners": 0,
+      "workers": 0,
+      "fee_pct": 1,
+      "schemes": [
+        {
+          "scheme": "PPLNS",
+          "fee_pct": 1
+        },
+        {
+          "scheme": "SOLO",
+          "fee_pct": 1
+        }
+      ],
+      "payout_schemes": [
+        "PPLNS",
+        "SOLO"
+      ],
+      "min_payout": 0.05,
+      "min_payout_unit": "TCSH",
+      "blocks_last_1000": null,
+      "last_block_height": null,
+      "last_block_time": null,
+      "region": null,
+      "regions": [],
+      "country_code": null,
+      "merged_mining": {
+        "supported": false,
+        "coins": [],
+        "note": null
+      },
+      "solo": true,
+      "active": true,
+      "source_name": "AriaPool public stats API",
+      "source_url": "https://pool.ariabrain.com/tcsh.html",
+      "from_miningpoolstats": false,
+      "verified_at": "2026-12-31T23:32:00Z",
+      "notes": "PPLNS: stratum+tcp://tcsh.ariabrain.com:3400; solo: port 3401. The API reported no active workers when checked; the pool page showed its last block about 11 hours earlier.",
+      "basis": "pool_api",
+      "hashrate_source": "https://pool.ariabrain.com/tcsh-api/stats",
+      "hashrate_observed_at": "2026-12-31T23:32:00Z",
+      "fee_source": "https://pool.ariabrain.com/tcsh-api/stats",
+      "fee_observed_at": "2026-12-31T23:32:00Z",
+      "miners_source": "https://pool.ariabrain.com/tcsh-api/stats",
+      "miners_observed_at": "2026-12-31T23:32:00Z",
+      "blocks_source": "https://pool.ariabrain.com/tcsh-api/stats",
+      "blocks_observed_at": "2026-12-31T23:32:00Z",
+      "min_payout_source": "https://pool.ariabrain.com/tcsh-api/stats",
+      "min_payout_observed_at": "2026-12-31T23:32:00Z"
     }
   ]
 }

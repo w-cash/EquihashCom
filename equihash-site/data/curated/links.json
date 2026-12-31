@@ -1273,6 +1273,48 @@
         "verified_at": "2026-10-03T10:50:50Z",
         "status": "verified"
       }
+    ],
+    "tcash": [
+      {
+        "kind": "website",
+        "url": "https://www.tcash.one/",
+        "label": "TCASH (tcash.one)",
+        "source_url": "https://www.tcash.one/",
+        "verified_at": "2026-12-31T23:31:40Z",
+        "status": "verified"
+      },
+      {
+        "kind": "x",
+        "url": "https://x.com/tcashcoin",
+        "label": "@tcashcoin",
+        "source_url": "https://www.tcash.one/",
+        "verified_at": "2026-12-31T23:31:40Z",
+        "status": "verified"
+      },
+      {
+        "kind": "telegram",
+        "url": "https://t.me/tcashone",
+        "label": "TCASH announcements",
+        "source_url": "https://www.tcash.one/",
+        "verified_at": "2026-12-31T23:31:40Z",
+        "status": "verified"
+      },
+      {
+        "kind": "explorer",
+        "url": "https://explorer.tcash.one/",
+        "label": "TCASH Explorer",
+        "source_url": "https://www.tcash.one/",
+        "verified_at": "2026-12-31T23:31:40Z",
+        "status": "verified"
+      },
+      {
+        "kind": "docs",
+        "url": "https://www.tcash.one/docs",
+        "label": "TCASH docs",
+        "source_url": "https://www.tcash.one/",
+        "verified_at": "2026-12-31T23:31:40Z",
+        "status": "verified"
+      }
     ]
   },
   "pools": {

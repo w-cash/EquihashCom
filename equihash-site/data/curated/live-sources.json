@@ -67,6 +67,22 @@
         "sample_blocks": "",
         "height": "net.height"
       }
+    },
+    {
+      "id": "tcash-network",
+      "target": "network",
+      "coin_id": "tcash",
+      "url": "https://explorer.tcash.one/api/v2/stats",
+      "label": "TCASH network hashrate, estimated by the TCASH explorer",
+      "unit": "Sol/s",
+      "fields": {
+        "available": "index.synced",
+        "hashrate": "hashrate_sols",
+        "updated_at": "updated",
+        "window_seconds": "",
+        "sample_blocks": "",
+        "height": "tip.height"
+      }
     }
   ]
 }

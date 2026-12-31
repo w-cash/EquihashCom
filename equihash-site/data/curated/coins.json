@@ -1,4 +1,65 @@
 {
   "_doc": "Hand-added Equihash coins that miningpoolstats does not cover. Each object uses the same shape as a coin in data/network.json (id, name, symbol, equihash {n,k}, hardware, network {...}, source_url, fetched_at). Unknown values: null (shown as n/a). Coins already present in network.json are ignored. Pools for a coin go in manual-pools.json with \"coin\": \"<SYMBOL>\".",
-  "coins": []
+  "coins": [
+    {
+      "id": "tcash",
+      "name": "TCASH",
+      "symbol": "TCSH",
+      "algo_label": "Equihash (200,9) on BLAKE3 (Zcash uses BLAKE2b)",
+      "equihash": {
+        "n": 200,
+        "k": 9
+      },
+      "z15_compatible": false,
+      "hardware": "GPU",
+      "mps_group": null,
+      "in_mps_index": false,
+      "network": {
+        "hashrate": 717451,
+        "unit": "Sol/s",
+        "hashrate_source": "https://explorer.tcash.one/api/v2/stats",
+        "hashrate_observed_at": "2026-12-31T23:31:40Z",
+        "basis": "network",
+        "difficulty": 564968.2298041666,
+        "height": 67368,
+        "block_time_target_s": 25,
+        "block_time_avg_s": 25.42,
+        "pools_hashrate": null,
+        "difficulty_source": "https://explorer.tcash.one/api/v2/stats",
+        "difficulty_observed_at": "2026-12-31T23:31:40Z",
+        "height_source": "https://explorer.tcash.one/api/v2/stats",
+        "height_observed_at": "2026-12-31T23:31:40Z",
+        "block_time_source": "https://explorer.tcash.one/api/v2/stats",
+        "block_time_observed_at": "2026-12-31T23:31:40Z",
+        "hashrate_upstream": null,
+        "live_source": "tcash-network"
+      },
+      "price_usd": null,
+      "price_source": null,
+      "block_reward_miner": {
+        "value": 2.08333333,
+        "unit": "TCSH",
+        "note": "Block subsidy before fees. First halving at block 5,039,995.",
+        "source_url": "https://explorer.tcash.one/api/v2/stats",
+        "fetched_at": "2026-12-31T23:31:40Z"
+      },
+      "mps_pool_count": 0,
+      "source_url": "https://www.tcash.one/",
+      "data_url": "https://explorer.tcash.one/api/v2/stats",
+      "fetched_at": "2026-12-31T23:31:40Z",
+      "status": "active",
+      "status_note": "Not listed on miningpoolstats. Uses Equihash 200,9 parameters with BLAKE3 in place of BLAKE2b, so Zcash ASICs and standard Equihash miners do not work unmodified. Mined with GPUs and CPUs.",
+      "status_sources": [
+        {
+          "label": "TCASH specifications",
+          "url": "https://www.tcash.one/specs"
+        },
+        {
+          "label": "TCASH source code",
+          "url": "https://git.tcash.one/tcash/tcash-core"
+        }
+      ],
+      "cross_checks": []
+    }
+  ]
 }
